@@ -261,7 +261,7 @@
 
 # ACDH-RedmineIssue: 29299
 :terralid_browse a skosmos:Vocabulary, void:Dataset ;
-  dc:title "TerraLID vocabularies" ;
+  dc:title "TerraLID Vocabulary" ;
   dc:subject :cat_stage ;
   dc:type mdrtype:THESAURUS ;
   void:uriSpace "http://vocab.terralid.org#" ;
@@ -270,7 +270,7 @@
   skosmos:defaultLanguage "en" ;
   skosmos:showTopConcepts "true" ;
   skosmos:hasMultiLingualProperty "true" ;
-  skosmos:fullAlphabeticalIndex "true" ;
+  skosmos:fullAlphabeticalIndex "false" ;
   skosmos:groupClass skos:Collection ;
   skosmos:mainConceptScheme <http://vocab.terralid.org#conceptScheme_a0559f69> ;
   skosmos:sparqlGraph <http://vocab.terralid.org> ;
